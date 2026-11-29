@@ -6,7 +6,8 @@
 - Home with animations (hero triptych + letter-by-letter wordmark, marquees, reveals, parallax), catalogue with filters (category, size, price, sort, search incl. article), product page (colour/size, article, «в образах», bot/Direct), lookbook + look page («Купити весь образ»), stores page, about, info pages (order, delivery/pickup, sizes, gift certificates, contacts), bag / checkout (Нова пошта or pickup in a shop) → order text for Direct (no bot yet), 404, favicon + OG image.
 
 ## Next
-- GitHub / Vercel — not set up yet (ask the user).
+- GitHub: github.com/plvn-code/butik (PUBLIC, main, pushed 2026-11-29).
+- Vercel: project butik on the vladgogal account (team vladgogals-projects) → https://butikshopstyle.vercel.app (also butik-inky.vercel.app), deployed by CLI (`vercel --global-config ~/.vercel-crm deploy --prod --yes`); NOT auto-deploying from GitHub (vladgogal has no access to the plvn-code repo). Env: NEXT_PUBLIC_SITE_URL set; noindex until launch.
 - Telegram bot for orders (optional): @BotFather → `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (could be the shop's existing bot owner).
 - Domain → `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_ALLOW_INDEXING=true`.
 

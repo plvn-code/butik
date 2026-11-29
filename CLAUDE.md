@@ -15,6 +15,7 @@ open -a "Google Chrome" http://localhost:3042
 ~/Desktop/nudes/research/.venv/bin/python -I scripts/build.py [--dry]   # captions + photos → src/data/catalog.json + public/images
 ~/Desktop/nudes/research/.venv/bin/python -I scripts/brand.py           # icon.png, apple-icon.png, opengraph-image.jpg
 ```
+Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (account vladgogal) → https://butikshopstyle.vercel.app. GitHub: plvn-code/butik (public) — commit and push after each finished task, then deploy (no auto-deploy).
 `node_modules` is a symlink to `~/Desktop/nudes/node_modules` (same package.json) — the user's disk is tight. Base code copied from ~/Desktop/sezony (onebyone layout), reworked.
 
 ## Design
